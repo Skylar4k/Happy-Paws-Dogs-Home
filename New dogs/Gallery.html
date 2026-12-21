@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery - Happy Paws</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5e6;
+        }
+
+        header {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        header p {
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #d9a066;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a.active,
+        nav a:hover {
+            color: #5a351d;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 35px;
+        }
+
+        .welcome a {
+            color: #8b5e3c;
+            font-weight: bold;
+        }
+
+        .welcome h2 {
+            color: #8b5e3c;
+            margin-bottom: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .photo {
+            background-color: white;
+            padding: 12px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #ccc;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .photo:hover {
+            transform: scale(1.05);
+        }
+
+        .photo img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .photo h3 {
+            color: #8b5e3c;
+            margin-top: 12px;
+        }
+
+        .photo p {
+            margin: 8px;
+            color: #555;
+        }
+
+        footer {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media screen and (max-width: 700px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media screen and (max-width: 450px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐶 DOGS GALLERY 🐾</h1>
+    <p>Welcome to the World of Cute and Lovely Dogs!</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="Gallery.html" class="active">Gallery</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<section class="welcome" id="home">
+    <h2>Welcome to Our Dogs Gallery!</h2>
+    <p>Explore our collection of beautiful, cute, and adorable dogs.</p>
+</section>
+
+<section class="gallery" id="gallery">
+
+    <div class="photo">
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500">
+        <h3>Golden Retriever</h3>
+        <p>Friendly and playful dog.</p>
+    </div>
+
+    <div class="photo">
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500">
+        <h3>Beagle</h3>
+        <p>Smart and energetic dog.</p>
+    </div>
+
+    <div class="photo">
+        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=500">
+        <h3>French Bulldog</h3>
+        <p>Cute and loving companion.</p>
+    </div>
+
+    <div class="photo">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500">
+        <h3>Shih Tzu</h3>
+        <p>Small and adorable dog.</p>
+    </div>
+
+    <div class="photo">
+        <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=500">
+        <h3>Puppy</h3>
+        <p>Sweet and lovable puppy.</p>
+    </div>
+
+    <div class="photo">
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500">
+        <h3>Husky</h3>
+        <p>Beautiful and active dog.</p>
+    </div>
+
+</section>
+
+<section class="welcome" id="about">
+    <h2>About Our Gallery</h2>
+    <p>
+        Our Dogs Gallery celebrates the beauty and happiness
+        of dogs. Every dog deserves love, care, and a happy home.
+    </p>
+    <p><a href="about.html">Learn more about Happy Paws →</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Dogs Gallery | Made with ❤️ for Dogs</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Happy Paws</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5e6;
+            color: #444;
+        }
+
+        header {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #d9a066;
+            text-align: center;
+            padding: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a.active,
+        nav a:hover {
+            color: #5a351d;
+        }
+
+        .banner {
+            background-color: #f5dfc4;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .banner h2 {
+            color: #8b5e3c;
+            font-size: 30px;
+        }
+
+        .banner img {
+            width: 80%;
+            max-width: 600px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 40px 20px;
+        }
+
+        .contact-info {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .contact-info h2 {
+            color: #8b5e3c;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin: 18px 0;
+            line-height: 1.6;
+        }
+
+        .contact-form {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .contact-form h2 {
+            color: #8b5e3c;
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        button {
+            background-color: #8b5e3c;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #d9a066;
+        }
+
+        .message a {
+            color: #8b5e3c;
+            font-weight: bold;
+        }
+
+        .message {
+            text-align: center;
+            padding: 30px;
+            background-color: #f5dfc4;
+        }
+
+        .message h2 {
+            color: #8b5e3c;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐶 HAPPY PAWS 🐾</h1>
+    <p>Love, Care, and Happiness for Every Dog!</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html" class="active">Contact Us</a>
+</nav>
+
+<section class="banner">
+    <h2>CONTACT US</h2>
+    <p>We Would Love to Hear From You!</p>
+
+    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=900"
+    alt="Happy Golden Retriever">
+</section>
+
+<div class="contact-container">
+
+    <div class="contact-info">
+        <h2>Get In Touch</h2>
+
+        <p>📍 <b>Address:</b> Philippines</p>
+
+        <p>📧 <b>Email:</b>
+        happypaws@gmail.com</p>
+
+        <p>📞 <b>Phone:</b>
+        0912-345-6789</p>
+
+        <p>🕒 <b>Opening Hours:</b>
+        Monday - Saturday</p>
+
+        <p>🐾 <b>Facebook:</b>
+        Happy Paws Dog Home</p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="alert('Thank you for contacting Happy Paws!'); return false;">
+
+            <input type="text"
+            placeholder="Your Name" required>
+
+            <input type="email"
+            placeholder="Your Email" required>
+
+            <input type="text"
+            placeholder="Subject" required>
+
+            <textarea
+            placeholder="Write your message here..."
+            required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </div>
+
+</div>
+
+<section class="message">
+    <h2>Thank You for Visiting Happy Paws! ❤️</h2>
+    <p>Every dog deserves love, care, and a happy home.</p>
+    <p><a href="index.html">← Back to Home</a></p>
+</section>
+
+<footer>
+    <p>© 2026 Happy Paws | Made with ❤️ for Dogs</p>
+</footer>
+
+</body>
+</html>

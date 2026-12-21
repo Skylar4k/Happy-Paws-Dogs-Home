@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Paws - Dogs Menu</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5e6;
+        }
+
+        header {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #d9a066;
+            text-align: center;
+            padding: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a.active,
+        nav a:hover {
+            color: #5a351d;
+        }
+
+        .home {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .home h2 {
+            color: #8b5e3c;
+            margin-bottom: 15px;
+        }
+
+        .home img {
+            width: 80%;
+            max-width: 600px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        .menu-title {
+            text-align: center;
+            color: #8b5e3c;
+            margin-top: 30px;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .menu-card {
+            background-color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #ccc;
+            transition: 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: scale(1.05);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .menu-card h3 {
+            color: #8b5e3c;
+            margin: 12px;
+        }
+
+        .menu-card p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .menu-card button {
+            background-color: #8b5e3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .menu-card button:hover {
+            background-color: #d9a066;
+        }
+
+        .about a,
+        .contact a {
+            color: #8b5e3c;
+            font-weight: bold;
+        }
+
+        .about {
+            background-color: #f5dfc4;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .contact {
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 700px) {
+            .menu-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .menu-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐶 HAPPY PAWS 🐾</h1>
+    <p>Everything Your Lovely Dogs Need!</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<section class="home" id="home">
+    <h2>Welcome to Happy Paws!</h2>
+    <p>Give your dogs the love, care, and happiness they deserve.</p>
+
+    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=900"
+    alt="Happy Dog">
+</section>
+
+<h2 class="menu-title" id="menu">OUR DOG MENU</h2>
+
+<div class="menu-container">
+
+    <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=500">
+        <h3>Dog Food</h3>
+        <p>Healthy and delicious meals for dogs.</p>
+        <button onclick="alert('Dog Food selected!')">View More</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=500">
+        <h3>Dog Toys</h3>
+        <p>Fun toys for happy and active dogs.</p>
+        <button onclick="alert('Dog Toys selected!')">View More</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=500">
+        <h3>Dog Accessories</h3>
+        <p>Collars, clothes, and cute accessories.</p>
+        <button onclick="alert('Accessories selected!')">View More</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=500">
+        <h3>Dog Grooming</h3>
+        <p>Bathing, brushing, and cleaning services.</p>
+        <button onclick="alert('Grooming selected!')">View More</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500">
+        <h3>Dog Breeds</h3>
+        <p>Discover different kinds of lovely dogs.</p>
+        <button onclick="alert('Dog Breeds selected!')">View More</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?w=500">
+        <h3>Dog Adoption</h3>
+        <p>Give homeless dogs a loving home.</p>
+        <button onclick="alert('Adoption selected!')">View More</button>
+    </div>
+
+</div>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Happy Paws is a dog-loving website that provides
+        information about dog food, toys, grooming,
+        accessories, and adoption.
+    </p>
+    <p><a href="about.html">Learn more about us →</a>
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: happypaws@gmail.com</p>
+    <p>Location: Philippines</p>
+    <p>Thank you for visiting Happy Paws!</p>
+    <p><a href="contact.html">Send us a message →</a></p>
+</section>
+
+<footer>
+    <p>© 2026 Happy Paws | Made with ❤️ for Dogs</p>
+</footer>
+
+</body>
+</html>

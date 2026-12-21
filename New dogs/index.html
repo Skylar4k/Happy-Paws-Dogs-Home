@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Paws - Dogs Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #8b5e3c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #d9a066;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section a {
+            color: #8b5e3c;
+            font-weight: bold;
+        }
+
+        nav a.active,
+        nav a:hover {
+            color: #59391f;
+        }
+
+        .home {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #f5dfc4;
+        }
+
+        .home img {
+            width: 80%;
+            max-width: 550px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        h2 {
+            color: #8b5e3c;
+            margin-bottom: 15px;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .dogs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .dog-card {
+            background: white;
+            padding: 15px;
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .dog-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .dog-card h3 {
+            color: #a66a35;
+            margin: 10px;
+        }
+
+        .care {
+            background-color: #f5dfc4;
+        }
+
+        .contact {
+            background-color: #fff8f0;
+        }
+
+        footer {
+            background-color: #8b5e3c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        button {
+            background-color: #8b5e3c;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d9a066;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐶 HAPPY PAWS DOG HOME 🐾</h1>
+    <p>A Happy Place for Every Dog!</p>
+</header>
+
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<section class="home" id="home">
+    <h2>Welcome to Happy Paws!</h2>
+    <p>Dogs are not just pets, they are part of our family.</p>
+
+    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=900"
+    alt="Cute Golden Retriever">
+
+    <br>
+    <button onclick="location.href='#dogs'">
+        Meet Our Dogs
+    </button>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Happy Paws Dog Home is a place where dogs receive
+        love, care, protection, and attention. Our mission
+        is to make every dog healthy, happy, and safe.
+    </p>
+    <p><a href="about.html">Read more about us →</a>
+    </p>
+</section>
+
+<section id="dogs">
+    <h2>Meet Our Lovely Dogs</h2>
+    <p><a href="Gallery.html">See more dogs in our gallery →</a></p>
+
+    <div class="dogs">
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500">
+            <h3>Golden Retriever</h3>
+            <p>Friendly, loyal, and playful.</p>
+        </div>
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=500">
+            <h3>Lovely Puppy</h3>
+            <p>Small, cute, and adorable.</p>
+        </div>
+
+        <div class="dog-card">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500">
+            <h3>Happy Dog</h3>
+            <p>Active, smart, and lovable.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="care" id="care">
+    <h2>Dog Care Tips</h2>
+    <p>🐾 Give your dog healthy food.</p>
+    <p>🐾 Always provide clean drinking water.</p>
+    <p>🐾 Take your dog for regular walks.</p>
+    <p>🐾 Keep your dog clean and healthy.</p>
+    <p>🐾 Visit the veterinarian regularly.</p>
+    <p><a href="menu.html">Shop food, toys, and grooming →</a></p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Want to know more about our dogs?</p>
+    <p>Email: happypaws@gmail.com</p>
+    <p>Location: Philippines</p>
+    <p>We are happy to help you!</p>
+    <p><a href="contact.html">Send us a message →</a></p>
+</section>
+
+<footer>
+    <p>© 2026 Happy Paws Dog Home</p>
+    <p>Made with ❤️ for Dogs</p>
+</footer>
+
+</body>
+</html>
